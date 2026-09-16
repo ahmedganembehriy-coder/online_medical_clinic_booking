@@ -1,0 +1,199 @@
+.auth-page {
+  background: #eef3f3;
+}
+.auth-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.auth-visual {
+  background: #103b3e;
+  color: white;
+  padding: 48px 8%;
+  display: flex;
+  flex-direction: column;
+}
+.login-visual { background: url('../images/doctors-team-v2.jpg') center/cover; position: relative; }
+.login-visual::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(21,117,119,.68), rgba(21,117,119,.08) 70%, transparent); pointer-events: none; }
+.login-visual > * { position: relative; z-index: 1; }
+.login-visual .visual-content { background: transparent; border: 0; border-radius: 0; padding: 26px 28px; backdrop-filter: none; box-shadow: none; }
+.login-visual .brand { text-shadow: 0 2px 12px rgba(0,80,82,.45); }
+html[dir="rtl"] .login-visual::after { background: linear-gradient(270deg, rgba(21,117,119,.68), rgba(21,117,119,.08) 70%, transparent); }
+html[dir="rtl"] .auth-shell { direction: rtl; }
+html[dir="ltr"] .auth-shell { direction: ltr; }
+.js-reveal { opacity: 0; transform: translateY(12px); transition: opacity .55s ease, transform .55s ease; }
+.js-reveal.is-visible { opacity: 1; transform: translateY(0); }
+.is-submitting { opacity: .72; transition: opacity .2s ease; }
+.auth-visual .brand {
+  font-size: 22px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.visual-content {
+  margin: auto 0;
+  max-width: 600px;
+}
+.visual-content h1 {
+  font-size: 52px;
+  line-height: 1.08;
+  margin: 16px 0;
+}
+.visual-content p {
+  color: #b9d0d0;
+  line-height: 1.8;
+  max-width: 520px;
+}
+.mini-stat-row {
+  display: flex;
+  gap: 45px;
+  margin-top: 35px;
+}
+.mini-stat-row strong,
+.mini-stat-row span {
+  display: block;
+}
+.mini-stat-row strong {
+  font-size: 24px;
+}
+.mini-stat-row span {
+  font-size: 11px;
+  color: #9bb6b7;
+  margin-top: 4px;
+}
+.auth-card-wrap {
+  display: grid;
+  place-items: center;
+  padding: 30px;
+}
+.auth-card {
+  width: min(430px, 100%);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 35px;
+  box-shadow: var(--shadow);
+}
+.auth-card h2 {
+  margin-top: 8px;
+}
+.auth-card .muted {
+  font-size: 13px;
+  margin: 7px 0 25px;
+}
+.auth-card .form-grid {
+  margin-top: 20px;
+}
+.demo-box {
+  background: #f5f8f8;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 13px;
+  margin-top: 18px;
+  display: grid;
+  gap: 4px;
+  font-size: 11px;
+  color: #68767c;
+}
+.demo-box strong {
+  color: #30484d;
+}
+.auth-footer {
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 22px 0 0;
+}
+.auth-footer a {
+  color: var(--primary);
+  font-weight: 800;
+}
+.mobile-brand {
+  display: none;
+  margin-bottom: 30px;
+  font-weight: 800;
+  font-size: 20px;
+}
+.mobile-brand .brand-mark {
+  margin-right: 8px;
+}
+.inline-form {
+  display: inline;
+}
+.notice {
+  padding: 12px 15px;
+  border-radius: 11px;
+  background: var(--mint);
+  color: var(--primary);
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+.detail-hero {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 25px;
+  align-items: center;
+}
+.detail-hero img {
+  width: 170px;
+  height: 170px;
+  border-radius: 25px;
+  object-fit: cover;
+}
+.detail-hero p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 13px 0;
+}
+.chip {
+  padding: 7px 10px;
+  background: #f1f5f5;
+  border-radius: 99px;
+  font-size: 11px;
+  color: #506269;
+  font-weight: 700;
+}
+.radio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+}
+.radio-grid label {
+  display: block;
+  position: relative;
+}
+.radio-grid input {
+  position: absolute;
+  opacity: 0;
+}
+.radio-grid span {
+  display: block;
+  border: 1px solid var(--line);
+  padding: 11px;
+  text-align: center;
+  border-radius: 10px;
+  font-size: 12px;
+}
+.radio-grid input:checked + span {
+  border-color: var(--primary);
+  background: var(--mint);
+  color: var(--primary);
+  font-weight: 800;
+}
+.divider {
+  height: 1px;
+  background: var(--line);
+  margin: 20px 0;
+}
+.actions-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 9px;
+  margin-top: 20px;
+}

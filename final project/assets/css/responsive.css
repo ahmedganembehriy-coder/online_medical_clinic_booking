@@ -1,0 +1,237 @@
+@media (max-width: 1000px) {
+  .sidebar {
+    width: 205px;
+  }
+  .main {
+    margin-left: 205px;
+    margin-right: 0;
+  }
+  .content,
+  .topbar {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+  .grid-4 {
+    grid-template-columns: 1fr 1fr;
+  }
+  .auth-shell {
+    grid-template-columns: 1fr;
+  }
+  .auth-visual {
+    display: none;
+  }
+  .mobile-brand {
+    display: block;
+  }
+  .appointment-row {
+    grid-template-columns: 1fr 1fr;
+  }
+  .appointment-row > *:last-child {
+    justify-self: start;
+  }
+}
+@media (max-width: 720px) {
+  .sidebar {
+    display: none;
+  }
+  .main {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .topbar {
+    padding: 16px;
+    min-height: 80px;
+  }
+  .topbar h1 {
+    font-size: 20px;
+  }
+  .user-chip > div:last-child {
+    display: none;
+  }
+  .content {
+    padding: 18px 16px;
+  }
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .form-grid.two,
+  .ticket-grid,
+  .detail-hero {
+    grid-template-columns: 1fr;
+  }
+  .hero {
+    padding: 22px;
+    display: block;
+  }
+  .hero-badge {
+    margin-top: 18px;
+  }
+  .radio-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .detail-hero img {
+    width: 120px;
+    height: 120px;
+  }
+  .appointment-row {
+    grid-template-columns: 1fr;
+  }
+  .appointment-row > *:last-child {
+    justify-self: stretch;
+  }
+  .ticket-actions {
+    flex-direction: column;
+  }
+  .auth-card {
+    padding: 25px;
+  }
+}
+
+/* Keep the existing sidebar usable on small screens. */
+.sidebar {
+  z-index: 10;
+  overflow-y: auto;
+}
+@media (max-width: 720px) {
+  .app-shell {
+    display: block;
+  }
+  .sidebar {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    min-height: 0;
+    padding: 16px;
+    overflow: visible;
+  }
+  .sidebar .brand {
+    margin: 0 4px 20px;
+  }
+  .sidebar-label {
+    margin-left: 6px;
+  }
+  .sidebar nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .sidebar nav a,
+  .logout {
+    padding: 10px 9px;
+    font-size: 12px;
+    gap: 8px;
+  }
+  .sidebar-bottom {
+    margin-top: 20px;
+  }
+  .help-card {
+    display: none;
+  }
+  .logout {
+    margin: 6px 0 0;
+  }
+  .main {
+    margin-left: 0;
+  }
+}
+
+/* Registration role selection â€” no JavaScript */
+.role-picker {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.role-option {
+  display: block;
+  position: relative;
+  cursor: pointer;
+}
+.role-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.role-option span {
+  display: grid;
+  gap: 5px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  transition: 0.2s;
+}
+.role-option b {
+  font-size: 15px;
+  color: var(--ink);
+}
+.role-option small {
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.role-option input:checked + span {
+  border-color: var(--primary);
+  background: var(--mint);
+  box-shadow: 0 0 0 3px #e5f3f2;
+}
+.role-option input:checked + span b {
+  color: var(--primary);
+}
+.doctor-registration-fields {
+  display: none;
+  border: 1px solid var(--line);
+  background: #fbfcfc;
+  border-radius: 15px;
+  padding: 16px;
+}
+.register-page:has(#role-doctor:checked) .doctor-registration-fields {
+  display: grid;
+  gap: 15px;
+}
+.section-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 2px;
+}
+.section-label span {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  font-weight: 800;
+  color: var(--primary);
+}
+.section-label small,
+.optional {
+  font-size: 10px;
+  color: var(--muted);
+  font-weight: 400;
+}
+.form-grid input[type="file"] {
+  padding: 9px;
+  background: #f8fafa;
+}
+.register-card {
+  width: min(590px, 100%);
+}
+@media (max-width: 720px) {
+  .role-picker {
+    grid-template-columns: 1fr;
+  }
+  .section-label {
+    display: grid;
+    gap: 3px;
+  }
+}
+
+.danger-zone {
+  border: 1px solid #f5d0d0;
+  border-left: 4px solid var(--danger);
+  margin-top: 24px;
+}
+.danger-zone .btn.danger {
+  transition: opacity 0.2s;
+}
+.danger-zone .btn.danger:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}

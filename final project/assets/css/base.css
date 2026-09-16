@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap");
+:root {
+  --ink: #16212b;
+  --muted: #74808b;
+  --line: #e7ebef;
+  --bg: #f6f8fa;
+  --card: #fff;
+  --primary: #157a78;
+  --primary-dark: #0d625f;
+  --mint: #e6f5f3;
+  --danger: #c95252;
+  --danger-bg: #fff0f0;
+  --warning: #a87415;
+  --warning-bg: #fff8e7;
+  --success: #287b57;
+  --success-bg: #eaf7f0;
+  --info: #356aa5;
+  --info-bg: #edf4fc;
+  --shadow: 0 14px 40px rgba(18, 36, 48, 0.07);
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: "DM Sans", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+html[dir="rtl"] body { direction: rtl; }
+html[dir="rtl"] .sidebar { inset: 0 0 0 auto; }
+html[dir="rtl"] .main { margin-left: 0; margin-right: 245px; }
+html[dir="rtl"] .table th { text-align: right; }
+a {
+  text-decoration: none;
+  color: inherit;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+.muted {
+  color: var(--muted);
+  line-height: 1.7;
+}
+.eyebrow {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: var(--primary);
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Manrope", sans-serif;
+  margin: 0;
+}
+h1 {
+  font-size: 28px;
+  margin-top: 5px;
+}
+h2 {
+  font-size: 25px;
+}
+h3 {
+  font-size: 18px;
+}
